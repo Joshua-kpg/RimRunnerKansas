@@ -1527,6 +1527,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "d3e4696d-bc61-4db4-930a-06222d269b7f": {
+   "awayMp": "5c8bd1ee-027a-41ec-80c6-ba964867739c",
+   "awayScore": 70,
+   "date": "2026-12-03",
+   "forfeit": false,
+   "gameId": "ks26-0117",
+   "homeMp": "d76049f6-03af-43af-91dc-dafcf21e5be1",
+   "homeScore": 37,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "d6f9bf06-c745-49f4-8d9c-69b64f541954": {
    "awayMp": "5e93d6cf-24cb-4e58-a845-50f738c56b20",
    "awayScore": 38,
