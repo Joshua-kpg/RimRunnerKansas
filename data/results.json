@@ -2110,6 +2110,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "61d1e66b-ae5a-493a-bafe-1b81fc6ea95e": {
+   "awayMp": "edc92a97-acb1-47f3-981b-dbb5aad8ca25",
+   "awayScore": 57,
+   "date": "2026-12-07",
+   "forfeit": false,
+   "gameId": "ks26-0244",
+   "homeMp": "0453b15a-6af0-405c-9236-9bd429ccc8be",
+   "homeScore": 42,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "624b68ab-f18e-4a61-9301-a860b62125e3": {
    "awayMp": "56e67a1c-b11b-4c35-9595-57056c5b0ca9",
    "awayScore": 45,
@@ -3830,6 +3843,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "abddc43b-034e-4535-b412-c74cf899180b": {
+   "awayMp": "d27ff8b5-8feb-43b1-8c7f-b4e1d9a4f473",
+   "awayScore": 35,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "ks26-0303",
+   "homeMp": "34f797f7-c43b-4142-9900-7cff7345e7be",
+   "homeScore": 90,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "acb61450-82a0-42d1-a740-bd0aa735b702": {
    "awayMp": "cdb30440-5997-4925-b38d-7cc5dd180a68",
    "awayScore": 21,
@@ -5298,6 +5324,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "ee102bef-8b4c-4056-aed3-47aa0136b567": {
+   "awayMp": "60f7a689-9322-486b-bd77-cf22fea628ab",
+   "awayScore": 52,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "ks26-0307",
+   "homeMp": "b5a9c1c3-b18e-4a18-9506-4587fedd02a9",
+   "homeScore": 84,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "ee586126-1e4b-4705-ad8f-6ee2f8239fde": {
    "awayMp": "fde83020-2e6f-43b9-b27f-c19a4052d15a",
    "awayScore": 77,
@@ -5347,6 +5386,19 @@
    "gameId": "ks26-0285",
    "homeMp": "cdb30440-5997-4925-b38d-7cc5dd180a68",
    "homeScore": 60,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "f11e323a-8e69-4c29-8245-906bb6fc9da2": {
+   "awayMp": "596a0500-d1c1-40df-822b-371c323a046f",
+   "awayScore": 56,
+   "date": "2026-12-07",
+   "forfeit": false,
+   "gameId": "ks26-0248",
+   "homeMp": "a56795bf-7883-4359-b8ba-bf8a6ef3e0b8",
+   "homeScore": 50,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
