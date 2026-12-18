@@ -551,6 +551,18 @@
    "state": "applied",
    "winner": "home"
   },
+  "0d3e8ce4-d583-436e-8fd5-a7cbceba1e5c": {
+   "awayMp": "3450c0af-ce38-4aa7-88c7-b1b19f49cac3",
+   "awayScore": 23,
+   "date": "2026-12-17",
+   "forfeit": false,
+   "homeMp": "15f3d8eb-de6b-42ed-939a-b3a2407edad6",
+   "homeScore": 87,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "0dcc0313-c78b-4a29-b348-6b3ede0ee748": {
    "awayMp": "c0a88409-bec6-403b-9d7f-1f0ad98d50f3",
    "awayScore": 41,
@@ -4817,6 +4829,18 @@
    "state": "applied",
    "winner": "home"
   },
+  "658fef37-5214-4569-bfd9-03d0aa687303": {
+   "awayMp": "5c8bd1ee-027a-41ec-80c6-ba964867739c",
+   "awayScore": 48,
+   "date": "2026-12-17",
+   "forfeit": false,
+   "homeMp": "236a2b03-fad6-437f-98ad-59b6fe6f2451",
+   "homeScore": 55,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "65a1f40e-3ee3-49e7-a777-4c4d78ae6500": {
    "awayMp": "0187306e-2ebd-4326-8312-63df3286dda4",
    "awayScore": 51,
@@ -5755,6 +5779,18 @@
    "state": "applied",
    "verified": true,
    "winner": "home"
+  },
+  "769d7d0e-14a7-4c3a-97ea-59c1d0d429b6": {
+   "awayMp": "84c56429-4d90-49e4-bdfc-1eb535a04fd0",
+   "awayScore": 56,
+   "date": "2026-12-16",
+   "forfeit": false,
+   "homeMp": "155ec426-4b83-4cf6-8032-45d009f068f6",
+   "homeScore": 36,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
   },
   "769e9a0a-7fd1-4bbb-8710-5c206d8afb52": {
    "awayMp": "f9afc9f2-d447-486c-b0b5-d62b4dd0d667",
@@ -12164,16 +12200,16 @@
   },
   "f5c22756-2b2a-4aa0-8f9f-fba821e13cb0": {
    "awayMp": "f302268d-5798-4105-b70b-6ea841424378",
-   "awayScore": 30,
+   "awayScore": 47,
    "date": "2026-12-17",
    "forfeit": false,
    "gameId": "ks26-0562",
    "homeMp": "e9663430-9ecf-4e70-aad9-c7241be86e3c",
-   "homeScore": 26,
+   "homeScore": 63,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
-   "winner": "away"
+   "winner": "home"
   },
   "f6279d83-888d-41b3-a070-85fd9b74d4a5": {
    "awayMp": "e34f2857-639e-409d-923f-6ae23bed2783",
