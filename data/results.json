@@ -8517,7 +8517,7 @@
   },
   "93cdd2ac-3571-42ae-b95c-86286f5831a0": {
    "awayMp": "9a985508-a95c-4a49-94ac-a261e41bc4ba",
-   "awayScore": 51,
+   "awayScore": 55,
    "date": "2026-12-19",
    "forfeit": false,
    "gameId": "ks26-0689",
@@ -12890,6 +12890,18 @@
    "source": "scores-page",
    "state": "applied",
    "verified": true,
+   "winner": "away"
+  },
+  "e25ee765-00bf-495e-8166-a8f5c93ffb10": {
+   "awayMp": "fc2041c0-4d6a-4e3b-a838-1efcd5b7bdcf",
+   "awayScore": 45,
+   "date": "2026-12-19",
+   "forfeit": false,
+   "homeMp": "48cab446-71a9-488f-abed-53cdc7c6b487",
+   "homeScore": 42,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
    "winner": "away"
   },
   "e26acbda-2a3c-4ae5-9d10-33856a941908": {
